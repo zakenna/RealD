@@ -1,0 +1,27 @@
+RealD/
+├── src/
+│   ├── api/              # Supabase 클라이언트 및 API 호출 함수
+│   │   └── supabase.js    # Supabase 초기화 및 공통 통신 로직
+│   ├── components/       # 재사용 가능한 UI 컴포넌트 (shadcn/ui 스타일)
+│   │   ├── ui/           # Button, Card, Input 등 기본 단위 컴포넌트
+│   │   ├── FeedItem.js    # SNS 홈 피드 개별 항목
+│   │   └── Timer.js       # 15분 인증 원형 타이머
+│   ├── constants/        # 컬러 시스템, 고정 텍스트, 환경 설정
+│   ├── hooks/            # 커스텀 훅 (useAuth, useLocation, useTimer)
+│   ├── navigation/       # Expo Router 또는 React Navigation 설정
+│   │   └── AppNavigator.js
+│   ├── screens/          # 주요 화면 단위
+│   │   ├── auth/         # Login, SignUp 화면
+│   │   ├── home/         # 메인 피드 화면
+│   │   ├── camera/       # 촬영 및 업로드 화면
+│   │   └── profile/      # 마이페이지 및 분석 대시보드
+│   ├── utils/            # 비타민 D 계산기, 시간 포맷팅 등 유틸 함수
+│   └── store/            # 전역 상태 관리 (Zustand 등 - 필요 시)
+├── supabase/             # Supabase 백엔드 관련 설정
+│   ├── functions/        # Edge Functions (날씨 검증, 알림 로직)
+│   │   └── verify-sunlight/
+│   └── migrations/       # SQL 테이블 스키마 이력 관리
+├── assets/               # 이미지, 아이콘, 폰트 파일
+├── .env                  # 환경 변수 (URL, API KEY)
+├── app.json              # Expo 설정 파일
+└── tailwind.config.js    # NativeWind(Tailwind) 설정
